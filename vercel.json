@@ -1,7 +1,5 @@
 {
-  "version": 2,
   "buildCommand": "pnpm build",
   "outputDirectory": "artifacts/resume/dist",
-  "installCommand": "pnpm install",
   "framework": "vite"
 }
